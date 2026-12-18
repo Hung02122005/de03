@@ -1,0 +1,16 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sach User - De 04</title>
+</head>
+<body>
+    <h2>Danh sach Users (DH52300634)</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr><th>ID</th><th>Name</th></tr>
+        {% for u in users %}
+        <tr><td>{{ u.id }}</td><td>{{ u.name }}</td></tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
